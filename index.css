@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10% 2%;
+    background-color: #ECFDF5;
+
+}
+
+.container {
+    margin: auto;
+    height: 80vh;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+hr {
+    background-color: black;
+    height: 1px;
+    width: 100%;
+}
+
+.main-header {
+    font-weight: bolder;
+    font-size: 2.5em;
+    width: 110%;
+    margin: 0 0 3px 0;
+    line-height: 45px;
+}
+
+.main-header span {
+    display: block;
+    color: green;
+}
+
+.header-text p {
+    margin-top: 10px;
+    font-size: 1em;
+    font-family: 'Gill Sans', 'Gill Sans MT', sans-serif;
+    color: rgb(85, 83, 83);
+    font-weight: bold;
+}
+
+.container button {
+    width: fit-content;
+    padding: 0.8em 1.4em;
+    font-weight: bold;
+    font-size: 1em;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 7px;
+}
+
+.password-display {
+    background-color: black;
+    width: 40%;
+    height: 30px;
+    color: green;
+    text-align: center;
+    font-size: 1.3em;
+}
+
+.password-container {
+    display: flex;
+    height: 5em;
+    gap: 20%;
+}
+
+.container input {
+    width: 80%;
+    border: 2px solid green;
+    border-radius: 15%;
+}
+
+.container input:focus {
+    border: 2px solid rgb(1, 31, 1);
+}
+
+label {
+    color: black;
+    font-weight: bold;
+    width: 70%;
+}
